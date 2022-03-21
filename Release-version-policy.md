@@ -1,0 +1,2 @@
+- The version number is in `A.B.C` format, where A is the “major” version, B is the “minor” version, and C is the “patch” version.
+- Incrementing only the last number would mean full backward compatibility.
