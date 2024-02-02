@@ -15,7 +15,7 @@
 ```
 bump2version --verbose --dry-run --new-version x.x.x release
 # tag the version
-git tag vx.x.x
+git tag x.x.x
 ```
 
 ## Bump a beta version
