@@ -20,5 +20,5 @@ git tag vx.x.x
 
 ## Bump a beta version
 ```
-bump2version --verbose --dry-run --new-version x.x.x.beta1 release
+bump2version --verbose --dry-run --new-version x.x.x.b1 release
 ```
