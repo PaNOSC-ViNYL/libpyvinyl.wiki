@@ -22,3 +22,7 @@ git tag vx.x.x
 ```
 bump2version --verbose --dry-run --new-version x.x.xb1 release
 ```
+
+## Draft
+1. Push to development
+2. Test by the GitHub CI
